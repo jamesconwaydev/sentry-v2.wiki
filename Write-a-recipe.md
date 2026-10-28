@@ -4,6 +4,6 @@ A recipe starts from something you were stuck with on a real host and ends with 
 - **Run every command and policy** before you post it. `sentry-v2ctl policy validate` and `policy test --event` will check a policy without touching anything.
 - **Start in dry-run.** If a recipe acts on a host, show it in dry-run first, then how to switch it on.
 - **Link, don't copy.** Point at [docs/](https://github.com/jamesconwaydev/sentry-v2/blob/main/docs/README.md) for keys and defaults, so the recipe doesn't go stale when they change.
-- **Name it `Recipe: <what it gets done>`**, and add it to [[Home]] and the sidebar.
+Post it in [Show and tell](https://github.com/jamesconwaydev/sentry-v2/discussions/categories/show-and-tell) as Markdown. I'll check it, add it here with your name on it, and link it from [[Home]].
 
-Not sure it fits, or found a recipe that's wrong? Say so in [Discussions](https://github.com/jamesconwaydev/sentry-v2/discussions).
+Found a recipe that's wrong? Say so in [Discussions](https://github.com/jamesconwaydev/sentry-v2/discussions), or open an issue.
